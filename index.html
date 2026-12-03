@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#26133f"><title>A Thousand Little Memories of Tanyaa 💜</title>
+<style>
+:root{--lilac:#d9b8ff;--pink:#f4c8e7;--paper:#fff9f2;--ink:#49385d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:#fff8ff;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#72539b,#34204e 48%,#171024 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.42;background-image:radial-gradient(2px 2px at 20% 30%,white 45%,transparent 55%),radial-gradient(1px 1px at 70% 20%,white 45%,transparent 55%),radial-gradient(2px 2px at 80% 75%,#f7d9ff 45%,transparent 55%);background-size:310px 310px;z-index:-1}
+header{text-align:center;padding:68px 18px 35px}.moon{font-size:42px;color:#f2dcff;text-shadow:0 0 24px #e4b8ff}
+.kicker{font:11px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#e8d4ff;margin-top:14px}
+h1{font-size:clamp(38px,8vw,70px);line-height:1.04;margin:16px auto;color:#fff;text-shadow:0 0 25px #d6a9ff70}
+header p{color:#e5d5f2;font-size:18px;line-height:1.6;margin:0 auto;max-width:560px}
+.wrap{width:min(980px,92%);margin:auto}
+.section-title{text-align:center;margin:42px 0 24px}.section-title h2{font-size:clamp(26px,5vw,38px);font-weight:normal;margin:0;color:#f3ddff}.section-title p{color:#d9c6eb;margin:9px 0 0}
+.scrapbook{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:25px;align-items:start}
+.polaroid{background:var(--paper);color:var(--ink);padding:12px 12px 18px;box-shadow:0 15px 35px #09041170;position:relative;transform:rotate(-1.2deg);transition:transform .2s}
+.polaroid:nth-child(even){transform:rotate(1.4deg);margin-top:22px}.polaroid:hover{transform:rotate(0) translateY(-4px)}
+.polaroid img{display:block;width:100%;height:360px;object-fit:cover;background:#ddd}
+.polaroid .caption{text-align:center;font-style:italic;font-size:17px;padding:14px 5px 0}
+.tape{position:absolute;top:-10px;left:38%;width:82px;height:22px;background:#d9bdffb8;transform:rotate(-5deg);box-shadow:0 2px 4px #0002}
+.video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.clip{background:#fff9f2;padding:10px 10px 15px;color:var(--ink);box-shadow:0 12px 30px #09041170}
+.clip video{width:100%;display:block;max-height:520px;background:#160f20}
+.clip p{text-align:center;margin:11px 0 0;font-style:italic}
+.letter{max-width:720px;margin:65px auto 30px;padding:clamp(25px,5vw,45px);border:1px solid #ffffff35;border-radius:24px;background:#ffffff12;backdrop-filter:blur(8px);text-align:center;box-shadow:0 18px 55px #08031155}
+.letter h2{color:#f1d9ff;font-weight:normal;font-size:32px;margin:0 0 18px}.letter p{font-size:18px;line-height:1.8;color:#eadcf5}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px 0}
+button{border:0;border-radius:999px;padding:13px 21px;background:linear-gradient(100deg,#c69aff,#f0b9df);color:#2d1744;font-weight:bold;cursor:pointer}
+footer{text-align:center;padding:38px 15px 55px;color:#d8c6e9;font:12px Arial,sans-serif;letter-spacing:.08em}
+#musicNote{font:12px Arial,sans-serif;color:#dfc9f4;text-align:center}
+@media(max-width:520px){header{padding-top:48px}.polaroid img{height:330px}.polaroid:nth-child(even){margin-top:0}}
+</style></head>
+<body>
+<header>
+ <div class="moon">☾ ✦</div><div class="kicker">a little universe made just for you</div>
+ <h1>A Thousand Little<br>Memories of Tanyaa</h1>
+ <p>Little snapshots, happy moments and a whole lot of love. Here's a tiny scrapbook to celebrate you. 💜</p>
+ <div class="actions"><button id="musicBtn">♫ Play a dreamy tune</button><a href="#memories"><button>Open the scrapbook ↓</button></a></div>
+ <div id="musicNote">Tap play for a short, original chime melody.</div>
+</header>
+<main class="wrap">
+ <section id="memories">
+  <div class="section-title"><h2>Pressed between the pages ♡</h2><p>Some moments deserve their own little frame.</p></div>
+  <div class="scrapbook">
+   <article class="polaroid"><span class="tape"></span><img src="assets/memory-photo-1.png" alt="Tanyaa looking out over the view"><div class="caption">A little moment, a lovely memory ✨</div></article>
+   <article class="polaroid"><span class="tape"></span><img src="assets/memory-photo-2.png" alt="A portrait memory of Tanyaa"><div class="caption">A picture worth keeping forever ♡</div></article>
+  </div>
+ </section>
+ <section>
+  <div class="section-title"><h2>Little moving memories 🎞</h2><p>Press play and relive these moments.</p></div>
+  <div class="video-grid">
+   <article class="clip"><video controls playsinline preload="metadata" poster="assets/clip-poster-1.jpg"><source src="assets/memory-clip-1.mp4" type="video/mp4"></video><p>A tiny moment to replay 💜</p></article>
+   <article class="clip"><video controls playsinline preload="metadata" poster="assets/clip-poster-2.jpg"><source src="assets/memory-clip-2.mp4" type="video/mp4"></video><p>One for the memory book ✨</p></article>
+   <article class="clip"><video controls playsinline preload="metadata" poster="assets/clip-poster-3.jpg"><source src="assets/memory-clip-3.mp4" type="video/mp4"></video><p>And another little favourite ♡</p></article>
+  </div>
+ </section>
+ <section class="letter">
+  <div class="moon">✧</div><h2>Happy Birthday, Tanyaa!</h2>
+  <p>I hope this new chapter brings you endless happiness, beautiful memories, exciting adventures, and every little thing your heart wishes for.</p>
+  <p>Thank you for being such a special part of my life — for the laughs, the random moments, and the memories that always make me smile.</p>
+  <p>No matter how busy life gets or how much things change, I'll always be cheering for you. Keep shining, keep being your wonderful self, and never forget how appreciated you are.</p>
+  <p>Here's to more unforgettable memories together. Have the most magical birthday! <span style="color:#ffc6e9">♡</span></p>
+  <p><strong>With lots of best-friend love,<br>Your favourite person (obviously) 😌</strong></p>
+ </section>
+</main>
+<footer>MADE WITH 💜 JUST FOR TANYAA · KEEP THESE MEMORIES CLOSE</footer>
+<script>
+let audio=null,playing=false,timer=null;
+function stop(){if(timer)clearTimeout(timer);if(audio){audio.close();audio=null}playing=false;document.getElementById('musicBtn').textContent='♫ Play a dreamy tune'}
+document.getElementById('musicBtn').addEventListener('click',()=>{
+ if(playing){stop();return}
+ const AC=window.AudioContext||window.webkitAudioContext;if(!AC){document.getElementById('musicNote').textContent='Audio is not supported in this browser.';return}
+ audio=new AC();playing=true;document.getElementById('musicBtn').textContent='Ⅱ Pause tune';
+ const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,659.25,783.99,1046.5];
+ notes.forEach((f,i)=>{let t=audio.currentTime+i*.48,o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.075,t+.04);g.gain.exponentialRampToValueAtTime(.0001,t+.42);o.connect(g);g.connect(audio.destination);o.start(t);o.stop(t+.44)});
+ timer=setTimeout(()=>{if(playing){audio.close();audio=null;playing=false;document.getElementById('musicBtn').textContent='♫ Play a dreamy tune';document.getElementById('musicNote').textContent='Hope that little melody made you smile 💜'}},6200);
+});
+</script></body></html>
